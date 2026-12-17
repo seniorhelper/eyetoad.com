@@ -189,7 +189,6 @@
     });
   }
 
-  var SPAM=/\b(viagra|casino|crypto|bitcoin|loan|SEO guarantee|buy followers|cheap traffic|make money fast|click here|free money)\b/i;
   function badName(v){return v.length<2||/[<>{}|\\]|https?:\/\//i.test(v);}
   function badPhone(v){return v.replace(/\D/g,'').length<10;}
   function badEmail(v){return !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);}
@@ -229,7 +228,6 @@
       if(badPhone(phone)){show('err','Please enter a valid phone number with area code.');return;}
       var email=document.getElementById('hero-email').value.trim();
       if(email&&badEmail(email)){show('err','Please check that email address.');return;}
-      if(SPAM.test(document.getElementById('hero-message').value))return;
 
       last=Date.now();
       btn.disabled=true;

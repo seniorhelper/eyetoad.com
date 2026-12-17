@@ -250,7 +250,6 @@ var CALC_ITEMS = [
     });
   }
 
-  var SPAM=/\b(viagra|casino|crypto|bitcoin|payday|loan|seo guarantee|buy followers|cheap traffic|make money fast|click here|free money|escort)\b/i;
 
   function wire(cfg){
     var form=document.getElementById(cfg.form);
@@ -292,7 +291,6 @@ var CALC_ITEMS = [
       }
       if(cfg.notes){
         var n=document.getElementById(cfg.notes);
-        if(n&&SPAM.test(n.value))return;
       }
 
       last=Date.now();

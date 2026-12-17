@@ -147,7 +147,6 @@ if(_bEs)_bEs.addEventListener('click',function(){setLang('es');});
     });
   }
 
-  var SPAM=/\b(viagra|casino|crypto|bitcoin|loan|SEO guarantee|buy followers|cheap traffic|make money fast|click here|free money)\b/i;
   function badName(v){return v.length<2||/[<>{}|\\]|https?:\/\//i.test(v);}
   function badPhone(v){return v.replace(/\D/g,'').length<10;}
   function badEmail(v){return !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);}
@@ -190,7 +189,6 @@ if(_bEs)_bEs.addEventListener('click',function(){setLang('es');});
     }
     var email=document.getElementById('v-email').value.trim();
     if(badEmail(email)){show('err',es()?'Ingresa un correo válido.':'Please enter a valid email address.');return;}
-    if(SPAM.test(document.getElementById('v-message').value))return;
 
     last=Date.now();
     btn.disabled=true;
