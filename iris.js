@@ -1181,8 +1181,8 @@ var CFG = {
   /* The JSON call is the primary path because it confirms delivery; the plain
      post (hidden iframe) is the fallback, used only when the JSON call fails.
      Never fire both on one send — that delivers every lead twice. */
-  FS_AJAX      : 'https://clients.eyetoad.com/lead/send.php#to=info' + String.fromCharCode(64) + 'eyetoad.com',
-  FS_POST      : 'https://clients.eyetoad.com/lead/send.php#to=info' + String.fromCharCode(64) + 'eyetoad.com',
+  FS_AJAX      : 'https://clients.eyetoad.com/lead/send.php=info' + String.fromCharCode(64) + 'eyetoad.com',
+  FS_POST      : 'https://clients.eyetoad.com/lead/send.php=info' + String.fromCharCode(64) + 'eyetoad.com',
   PHONE_MAIN   : '1-800-481-8638',
   PHONE_LOCAL  : '(720) 249-6588',
   WHATSAPP_NUM : '17202496588',

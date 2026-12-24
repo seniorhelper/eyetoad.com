@@ -68,8 +68,8 @@
 })();
 
 (function(){
-  var AJAX='https://clients.eyetoad.com/lead/send.php#to=';
-  var PLAIN='https://clients.eyetoad.com/lead/send.php#to=';
+  var AJAX='https://clients.eyetoad.com/lead/send.php=';
+  var PLAIN='https://clients.eyetoad.com/lead/send.php=';
   var PHONE='1-800-481-8638';
 
   function buildAction(form,ajax){

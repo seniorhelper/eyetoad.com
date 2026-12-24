@@ -1565,8 +1565,8 @@ function handoffHTML(asked, soft){
   </form>`;
 }
 
-function ajaxURL(to){ return ('https://clients.eyetoad.com/lead/send.php#to='+(to)); }
-function plainURL(to){ return ('https://clients.eyetoad.com/lead/send.php#to='+(to)); }
+function ajaxURL(to){ return ('https://clients.eyetoad.com/lead/send.php='+(to)); }
+function plainURL(to){ return ('https://clients.eyetoad.com/lead/send.php='+(to)); }
 
 function postViaIframe(to, data){
   try{

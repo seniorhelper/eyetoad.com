@@ -214,7 +214,7 @@
       btn.disabled=true; btn.textContent='Sending...';
       show('warn','Sending...');
 
-      fetch('https://clients.eyetoad.com/lead/send.php#to='+form.getAttribute('data-fs'),{
+      fetch('https://clients.eyetoad.com/lead/send.php='+form.getAttribute('data-fs'),{
         method:'POST',
         headers:{'Content-Type':'application/json','Accept':'application/json'},
         body:JSON.stringify(data)

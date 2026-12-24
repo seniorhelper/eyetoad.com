@@ -97,8 +97,8 @@ function etaTo(form){
   }catch(e){ return ''; }
 }
 (function(){
-  var AJAX='https://clients.eyetoad.com/lead/send.php#to=';
-  var PLAIN='https://clients.eyetoad.com/lead/send.php#to=';
+  var AJAX='https://clients.eyetoad.com/lead/send.php=';
+  var PLAIN='https://clients.eyetoad.com/lead/send.php=';
   var PHONE='1-800-481-8638';
 
   function buildAction(form,ajax){
@@ -446,7 +446,7 @@ function etaTo(form){
     var email=document.getElementById('lf-email').value.trim();
     if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)){e.preventDefault();show('Please enter a valid email address.');return;}
 
-    form.action=('https://clients.eyetoad.com/lead/send.php#to='+(etaTo(form)));
+    form.action=('https://clients.eyetoad.com/lead/send.php='+(etaTo(form)));
     last=now;
     btn.disabled=true;
     btn.textContent='Sending...';
