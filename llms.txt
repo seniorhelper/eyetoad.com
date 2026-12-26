@@ -148,6 +148,8 @@ mean we have a local office there.
 
 - [Product & Packaging Design](https://eyetoad.com/product-design/): packaging, labels, brand identity, print, signage, vehicle wraps, NFC cards, web and app UI and ad creative; concepts on mockups, revisions, print-ready files and web assets; free in-browser Mockup Studio; quoted per project
 
+- [Restaurant Marketing Services](https://eyetoad.com/restaurant-growth/): free website and market analysis for restaurants, growth dashboard, NFC table menus, AI agents and video commercials
+
 - [Business in a Box](https://eyetoad.com/business-in-a-box/): we build a custom-coded lead site, run SEO, AI search and AI agents on it monthly and route the calls to you; you sell and keep a negotiated revenue share that steps up with agreed performance targets; one business per trade per city, month to month, 30 days written notice, no guarantees
 
 - [Toad: A Talking AI for Your Website](https://eyetoad.com/toad/): a talking AI assistant for your website: greets visitors, answers in a natural voice and typed chat 24/7 from the prices, hours and services you approve, discloses it is an AI, never cold calls, hands the lead to you; quoted to your site, month to month, 30 days written notice, no guarantees
@@ -199,6 +201,7 @@ mean we have a local office there.
 - Other live builds and directories we run are listed on [Our Work](https://eyetoad.com/our-work/).
 
 ## AI agents for business
+- [AI Receptionist for Small Business](https://eyetoad.com/ai-receptionist/): AI phone receptionist, answers 24/7, books or qualifies, texts the lead; from $1,500 setup + $297/mo, call volume affects the monthly; missed-call text-back $250 + $49/mo; month to month, 30 days written notice, all sales final
 
 Eye To Ad Media custom-codes AI agents that take over repetitive business
 tasks: inbox triage and draft replies, lead follow-up, booking and
@@ -412,6 +415,8 @@ Researched remotely from Denver; each has its own market data and FAQ:
 - [Wheat Ridge SEO | Local SEO for Wheat Ridge, CO](https://eyetoad.com/locations/wheat-ridge-seo/)
 
 ## Blog
+- [ChatGPT Ads for Local Business: Run Them in 2027?](https://eyetoad.com/blog/chatgpt-ads-local-business/): ChatGPT ads are self-serve now. Who should wait, how to work out your break-even click price, and a four-week test a local business can actually judge.
+- [AI Receptionist Script: What to Write Down First](https://eyetoad.com/blog/ai-receptionist-call-script/): The nine things to write down before software answers your phone, a call flow you can copy, what it should never do and ten test calls.
 - [Google Business Profile Not Getting Calls? Denver Fix List](https://eyetoad.com/blog/google-business-profile-not-getting-calls/): Profile views but a quiet phone? Find the leak: wrong searches, a broken call path, the side-by-side comparison, or a different button.
 - [Switching SEO Companies Without Losing Rankings: Checklist](https://eyetoad.com/blog/switching-seo-companies/): Which accounts to own before you give notice, what to back up, how to hand off cleanly and what to watch for 60 days.
 - [SEO Contract Checklist: 12 Clauses to Read Before You Sign](https://eyetoad.com/blog/seo-contract-checklist/): Term, scope, ownership, reporting, price changes and how you leave: the contract clauses to check before hiring an SEO company.
