@@ -228,6 +228,7 @@ const hero = `<section class="pk-hero" aria-labelledby="pk-h1">
 <input type="hidden" name="_subject" value="Custom SEO plan request (seo-packages hero)">
 <button type="submit" class="pk-plan-go">Send me my plan <span aria-hidden="true">&rarr;</span></button>
 <p class="pk-plan-n">A real person replies within one business day with questions and a written plan. <a href="/privacy-policy/">Privacy</a></p>
+<p class="form-legal" style="font-size:14px;line-height:1.5;margin:12px 0 0;grid-column:1/-1;flex-basis:100%">By sending this, you agree we may call, text or email you about your request. Reply STOP to any text to opt out. Consent is not a condition of purchase. <a href="/privacy-policy/" style="color:inherit;text-decoration:underline">Privacy policy</a>.</p>
 </form>
 </div>
 </section>`;

@@ -236,6 +236,7 @@
     document.body.appendChild(panel);
     var mounted=false,opener=null;
     function openChat(from){
+      if(from===mouth)from=mouth.querySelector('.eh-lips')||from;
       opener=from||null;hideSay();
       if(!mounted){B.mount(panel.querySelector('.eh-chat-body'));mounted=true;}
       panel.hidden=false;root.classList.add('eh-chat-open');
@@ -249,8 +250,12 @@
     panel.querySelector('.eh-chat-x').addEventListener('click',closeChat);
     document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!panel.hidden)closeChat();});
     if(mouth){
-      mouth.removeAttribute('aria-hidden');mouth.setAttribute('role','button');mouth.tabIndex=0;
-      mouth.setAttribute('aria-label','Tap the lips to hear Toad, our AI assistant');
+      mouth.removeAttribute('aria-hidden');
+      /* a real button laid over the lips: the wrapper also holds the speech bubble's buttons, so it must not be a control itself */
+      var lb=document.createElement('button');lb.type='button';lb.className='eh-lips';
+      lb.setAttribute('aria-label','Tap the lips to hear Toad, our AI assistant');
+      lb.style.cssText='position:absolute;inset:0;width:100%;height:100%;padding:0;margin:0;border:0;background:transparent;border-radius:16px;cursor:pointer';
+      mouth.insertBefore(lb,say&&say.parentNode===mouth?say:null);
       var voiceOK=false;B.ready().then(function(r){voiceOK=!!r.voice;});
       function lips(){
         markTapped();
@@ -262,7 +267,6 @@
         B.startVoice();
       }
       mouth.addEventListener('click',lips);
-      mouth.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();lips();}});
       var zipBtn=say&&say.querySelector('.eh-zip');
       if(zipBtn)zipBtn.addEventListener('click',function(e){e.stopPropagation();if(B.inVoice&&B.inVoice())B.stopVoice();zipped=true;root.classList.add('eh-zipped');try{sessionStorage.setItem('ehZipped','1');}catch(x){}hideSay();var h=mouth.querySelector('.eh-hint');if(h)h.textContent='Zipped. Tap the lips to unzip Toad';});
     }

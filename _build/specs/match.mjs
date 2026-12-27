@@ -149,6 +149,7 @@ const builder = `<section class="k-sec mt-ob" id="order" aria-labelledby="mt-ob-
 <button type="submit" class="mt-go ob-send">Send to the eyetoad.com team <span aria-hidden="true">&rarr;</span></button>
 <p class="ob-note" id="mt-ob-note">No payment now. A real person checks your order, confirms the scope and sends an invoice for what you pay. We use your details only to reply about this order. <a href="/privacy-policy/">Privacy policy</a>.</p>
 </fieldset>
+<p class="form-legal" style="font-size:14px;line-height:1.5;margin:12px 0 0;grid-column:1/-1;flex-basis:100%">By sending this, you agree we may call, text or email you about your request. Reply STOP to any text to opt out. Consent is not a condition of purchase. <a href="/privacy-policy/" style="color:inherit;text-decoration:underline">Privacy policy</a>.</p>
 <div class="ob-done" id="obDone" hidden tabindex="-1">
 <p class="ob-done-k">Order sent to the eyetoad.com team</p>
 <p id="obDoneSum"></p>

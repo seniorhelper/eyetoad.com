@@ -116,6 +116,7 @@ ${P('My AI Agent Army', 'https://www.myaiagentarmy.com/', 'Our AI agent workshop
 <p class="lb-fine" id="lb-need">Tick the box above to send.</p>
 <p class="lb-status" id="lb-status" role="status" aria-live="polite" hidden></p>
 <p class="lb-fine">We use these details only to reply to you; see our <a href="/privacy-policy/">privacy policy</a>.</p>
+<p class="form-legal" style="font-size:14px;line-height:1.5;margin:12px 0 0;grid-column:1/-1;flex-basis:100%">By sending this, you agree we may call, text or email you about your request. Reply STOP to any text to opt out. Consent is not a condition of purchase. <a href="/privacy-policy/" style="color:inherit;text-decoration:underline">Privacy policy</a>.</p>
 <noscript><p class="lb-fine"><b>This form needs JavaScript.</b> Call 1-800-481-8638 instead.</p></noscript>
 </form>
 </div>
