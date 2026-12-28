@@ -26,7 +26,12 @@ const swapAll = (a, b) => { if (!html.includes(a)) throw new Error('template anc
 swapAll(`<title>${tplTitle}</title>`, `<title>${esc(spec.title)}</title>`);
 swapAll(`content="${tplTitle}"`, `content="${esc(spec.title)}"`);
 swapAll(`content="${tplDesc}"`, `content="${esc(spec.description)}"`);
-swapAll(tplUrl, url);
+if (isPost) swapAll(tplUrl, url);
+else {
+  // Money pages: only the canonical and og:url point at the template's own address. A blanket swap of the site root
+  // also rewrote image URLs and the #organization / #website ids, which dropped those schema nodes from the page.
+  for (const a of ['<link rel="canonical" href="https://eyetoad.com/">', '<meta property="og:url" content="https://eyetoad.com/">']) swapAll(a, a.replace('https://eyetoad.com/', url));
+}
 if (isPost) {
   html = html.replace(/<meta property="article:published_time" content="[^"]+">/, `<meta property="article:published_time" content="${spec.date}T08:00:00-06:00">`);
   html = html.replace(/<meta property="article:modified_time" content="[^"]+">/, `<meta property="article:modified_time" content="${spec.date}T08:00:00-06:00">`);
